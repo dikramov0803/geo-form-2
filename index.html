@@ -12,7 +12,9 @@
       function (position) {
         const lat = position.coords.latitude;
         const lon = position.coords.longitude;
-        const geo = lat + "," + lon;
+
+        // Ссылка на Google Maps
+        const geo = "https://www.google.com/maps?q=" + lat + "," + lon;
 
         const formUrl =
           "https://docs.google.com/forms/d/e/1FAIpQLSdzeLcCK7V9EOe7lgnvZbzvyaO3JRktVYQN8U0KNihrwmZ7bw/viewform" +
